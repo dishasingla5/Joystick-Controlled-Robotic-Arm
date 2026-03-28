@@ -1,4 +1,4 @@
-#  Joystick Controlled Robotic Arm
+#  Real-time joystick-based multi-DOF control system
 
 ##  Overview
 
